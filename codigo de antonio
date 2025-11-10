@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+    <meta name=" viewport"
+    content="width=device-width, initial-sacale=1.0">
+    <title>Portal da matematica</title>
+    <link rel = "stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Portal da Matematica</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato </a></li>
+                </ul>
+                </nav>
+                </header>
+                <main>
+                    <section>
+                        <h2>Bem-vindo ao Portal da Matematica</h2>
+                    <p>Este é um espaço dedicado ao aprendizado de matematica  </p>
+                    </section> 
+                    <section>
+                        <h2>Recursos Adicionais</h2>
+                        <ul>
+                            <li><a href="exercicios.html">Exercícios</a></li>
+    <li><a href="videos.html">Vídeos</a></li>
+    <li><a href="livros.html">Livros</a></li>
+    </ul>
+    </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Portal da Matematica</p>
+        </footer>
+        </body>
+        </html>
+  <section id="exemplos-atividades">
+    <h2>Exemplos e Atividades</h2>
+
+    <p>Abaixo há exemplos resolvidos e links para praticar. Use os links locais para páginas do seu site (por exemplo, <code>exercicios.html</code>) ou os recursos externos sugeridos.</p>
+
+    <h3>Operações básicas (com soluções)</h3>
+    <ul>
+      <li>
+        <details>
+          <summary>Adição — Exemplo 1: 457 + 289</summary>
+          <p>Resolução passo a passo:</p>
+          <ol>
+            <li>7 + 9 = 16 → escrever 6 e levar 1</li>
+            <li>5 + 8 + 1 (vai) = 14 → escrever 4 e levar 1</li>
+            <li>4 + 2 + 1 (vai) = 7 → resultado: 746</li>
+          </ol>
+          <p><strong>Resposta:</strong> 746</p>
+        </details>
+      </li>
+
+      <li>
+        <details>
+          <summary>Subtração — Exemplo 2: 1000 − 376</summary>
+          <p>Resolução:</p>
+          <ol>
+            <li>0 − 6 não dá, empresta 1 → 10 − 6 = 4</li>
+            <li>0 (agora 9) − 7 = 2</li>
+            <li>9 − 3 = 6</li>
+            <li><strong>Resposta:</strong> 624</li>
+          </ol>
+        </details>
+      </li>
+
+      <li>
+        <details>
+          <summary>Multiplicação — Exemplo 3: 43 × 27</summary>
+          <p>Resolução (método tradicional):</p>
+          <ol>
+            <li>43 × 7 = 301</li>
+            <li>43 × 20 = 860</li>
+            <li>301 + 860 = 1 161</li>
+          </ol>
+          <p><strong>Resposta:</strong> 1 161</p>
+        </details>
+      </li>
+
+      <li>
+        <details>
+          <summary>Divisão — Exemplo 4: 985 ÷ 5</summary>
+          <p>Resolução:</p>
+          <ol>
+            <li>9 ÷ 5 = 1 (resto 4) → 48</li>
+            <li>48 ÷ 5 = 9 (resto 3) → 35</li>
+            <li>35 ÷ 5 = 7</li>
+            <li><strong>Resposta:</strong> 197</li>
+          </ol>
+        </details>
+      </li>
+    </ul>
+
+    <h3>Problemas rápidos para praticar</h3>
+    <ol>
+      <li>324 + 578 = ?</li>
+      <li>802 − 457 = ?</li>
+      <li>36 × 14 = ?</li>
+      <li>1 234 ÷ 6 = ? (divisão exata ou com resto)</li>
+    </ol>
+    <p>As respostas estão em <a href="#respostas">baixo nesta página</a> para quem quiser conferir depois de tentar.</p>
+
+    <h3>Atividades e links úteis</h3>
+    <ul>
+      <li><a href="exercicios.html#adicao">Exercícios locais — Adição</a> (você pode criar âncoras em <code>exercicios.html</code>)</li>
+      <li><a href="exercicios.html#fracao">Exercícios locais — Frações</a></li>
+      <li><a href="videos.html">Vídeos explicativos</a></li>
+      <li><a href="livros.html">Livros e PDFs recomendados</a></li>
+      <li><a href="https://pt.khanacademy.org" target="_blank" rel="noopener noreferrer">Khan Academy (português)</a> — ótimos exercícios interativos</li>
+      <li><a href="https://www.geogebra.org" target="_blank" rel="noopener noreferrer">GeoGebra</a> — geometria e visualizações interativas</li>
+      <li><a href="https://www.mat.ufrgs.br/~esilva/provas/" target="_blank" rel="noopener noreferrer">Provas e resoluções (exemplo de repositório universitário)</a></li>
+    </ul>
+
+    <h3 id="respostas">Respostas dos problemas rápidos</h3>
+    <ol>
+      <li>324 + 578 = 902</li>
+      <li>802 − 457 = 345</li>
+      <li>36 × 14 = 504</li>
+      <li>1 234 ÷ 6 = 205 com resto 4 (ou 205,666...)</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Portal da Matemática</p>
+</footer>
